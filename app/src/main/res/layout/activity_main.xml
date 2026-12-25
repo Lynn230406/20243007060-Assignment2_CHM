@@ -15,12 +15,6 @@
         android:scaleType="fitCenter"
         android:contentDescription="Game banner" />
 
-    <ImageView
-        android:layout_width="match_parent"
-        android:layout_height="60dp"
-        android:src="@drawable/img_wakamole_text"
-        android:scaleType="fitCenter"
-        android:contentDescription="Game title" />
 
     <Space
         android:layout_width="match_parent"
