@@ -39,7 +39,7 @@ public class LeaderboardActivity extends AppCompatActivity {
         TextView emptyText = findViewById(R.id.tvEmpty);
 
         ArrayList<Player> players =
-                Leaderboard.getInstance().getLeaderboard();
+                Leaderboard.getInstance(this).getLeaderboard();
 
         if (players.isEmpty()) {
             emptyText.setVisibility(View.VISIBLE);

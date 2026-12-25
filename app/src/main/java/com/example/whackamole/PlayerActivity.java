@@ -75,7 +75,7 @@ public class PlayerActivity extends AppCompatActivity {
 
         Player player = new Player(name, avatarId, finalScore);
 
-        Leaderboard.getInstance().updateLeaderboard(player);
+        Leaderboard.getInstance(this).updateLeaderboard(player);
 
         android.content.Intent intent = new android.content.Intent(
                 this, LeaderboardActivity.class
