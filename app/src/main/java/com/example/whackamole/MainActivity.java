@@ -29,6 +29,9 @@ public class MainActivity extends AppCompatActivity {
     }
 
     public void onClickLeaderboard() {
-        Toast.makeText(this, "Leaderboard", Toast.LENGTH_SHORT).show();
+        android.content.Intent intent = new android.content.Intent(
+                this, LeaderboardActivity.class
+        );
+        startActivity(intent);
     }
 }
