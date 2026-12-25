@@ -57,7 +57,9 @@ public class LeaderboardActivity extends AppCompatActivity {
             TextView name = row.findViewById(R.id.tvPlayerName);
             TextView score = row.findViewById(R.id.tvScore);
 
-            avatar.setImageDrawable(player.getPlayerAvatar());
+            avatar.setImageDrawable(
+                    player.getPlayerAvatar(this)
+            );
             name.setText(player.getPlayerName());
             score.setText(String.valueOf(player.getPlayerScore()));
 

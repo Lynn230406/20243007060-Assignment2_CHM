@@ -73,7 +73,7 @@ public class PlayerActivity extends AppCompatActivity {
             return;
         }
 
-        Player player = new Player(name, avatar, finalScore);
+        Player player = new Player(name, avatarId, finalScore);
 
         Leaderboard.getInstance().updateLeaderboard(player);
 
