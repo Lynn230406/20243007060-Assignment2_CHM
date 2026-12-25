@@ -77,8 +77,12 @@ public class PlayerActivity extends AppCompatActivity {
 
         Leaderboard.getInstance().updateLeaderboard(player);
 
-        Toast.makeText(this, "Score saved",
-                Toast.LENGTH_SHORT).show();
+        android.content.Intent intent = new android.content.Intent(
+                this, LeaderboardActivity.class
+        );
+
+        startActivity(intent);
+        finish();
     }
 
     private int getAvatarResource(int selectedId) {
