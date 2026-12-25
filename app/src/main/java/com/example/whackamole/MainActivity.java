@@ -22,7 +22,10 @@ public class MainActivity extends AppCompatActivity {
     }
 
     public void onClickPlay() {
-        Toast.makeText(this, "Play Game", Toast.LENGTH_SHORT).show();
+        android.content.Intent intent = new android.content.Intent(
+                this, GameActivity.class
+        );
+        startActivity(intent);
     }
 
     public void onClickLeaderboard() {
