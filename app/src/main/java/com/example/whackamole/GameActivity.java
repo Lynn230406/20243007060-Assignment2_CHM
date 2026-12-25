@@ -69,12 +69,12 @@ public class GameActivity extends AppCompatActivity
 
     @Override
     public void onGameFinished(int score) {
-        Toast.makeText(
-                this,
-                "Final score: " + score,
-                Toast.LENGTH_LONG
-        ).show();
+        android.content.Intent intent = new android.content.Intent(
+                this, PlayerActivity.class
+        );
 
+        intent.putExtra("finalScore", score);
+        startActivity(intent);
         finish();
     }
 
